@@ -3,7 +3,7 @@
 1. Create a codespace with Norepted <br>
    a. Click on the green "Code" drop down button <br>
    b. Click on codespaces and create codespaces on master <br>
-2. Enter the following commands in the terminal <br>
+2. Enter the following commands in the terminal (Ctrl+Shift+V to paste the command in terminal)<br>
    a. `git clone https://github.com/wea-f/Norepted.git` <br>
    b. `npx http-server` <br>
    c. `y` to install the package to run the server <br>
